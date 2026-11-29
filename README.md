@@ -1,35 +1,27 @@
-# Books-market-on-API-Google-Books
+# Books Market
 
-## Available Scripts
+A responsive bookstore storefront built on the Google Books API, without a framework: plain JavaScript, SCSS and Webpack.
 
-In the project directory, you can run:
+[![Live demo](https://img.shields.io/badge/%E2%96%B6%20Live%20demo-2ea44f?style=for-the-badge)](https://iliatsitovich.github.io/Books-market-on-API-Google-Books/)
 
-### `npm run start`
+![Book catalog with categories](docs/images/catalog.png)
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+## Features
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+- **Catalog by category.** 16 subjects from Art & Fashion to Travel & Maps, loaded from the Google Books API.
+- **Load more.** Books arrive six at a time with `startIndex` pagination.
+- **Cart.** "Buy now" adds a book to the cart; the cart is kept in `localStorage`, so it survives a page reload.
+- **Hero slider.** Hand-written slider with dots and autoplay.
+- **Responsive layout.** Separate styles for the header, slider and catalog on tablets and phones, with a burger menu.
 
+## Tech stack
 
-### `npm run build-dev`
+`JavaScript (ES6+)` `Fetch API` `SCSS` `Webpack 5` `Babel` `GitHub Pages`
 
-Builds the app for development mode to the `dist` folder.\
-It correctly bundles in production mode and optimizes the build for the best performance.
+## Getting started
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-
-### `npm run build-prod`
-Builds the app for production mode to the `dist` folder.\
-It correctly bundles in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-### `npm run clear`
-Clear files the app in the `dist` folder.\
-
-
+```bash
+npm install
+npm run start        # dev server on http://localhost:3000
+npm run build-prod   # production build to dist/
+```
