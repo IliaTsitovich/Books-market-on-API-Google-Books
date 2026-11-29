@@ -196,7 +196,7 @@
                 .text-descriptions {
                     height: max-content;
                     overflow: hidden;
-                    word-break: break-all;
+                    overflow-wrap: break-word;
                     @include title(10px, normal, 400, $font2, 14px, capitalize, $greyText, 0 ,0 ,0);
                 }
             }
