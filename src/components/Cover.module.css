@@ -1,0 +1,30 @@
+.cover {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  border-radius: 4px 8px 8px 4px;
+  background: #eee6dc;
+  box-shadow: var(--shadow);
+}
+
+.fallback {
+  display: flex;
+  align-items: flex-end;
+  padding: var(--space-4);
+  background: linear-gradient(160deg, #6b52d8, #3b2a8f);
+  color: #fff;
+}
+
+.fallbackTitle {
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  line-height: 1.2;
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.large {
+  max-width: 240px;
+}
