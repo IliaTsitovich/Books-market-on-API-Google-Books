@@ -1,0 +1,72 @@
+.dialog {
+  padding: 0;
+  border: 0;
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: 0 24px 64px -16px rgb(30 27 24 / 40%);
+}
+
+.dialog::backdrop {
+  background: rgb(30 27 24 / 45%);
+  backdrop-filter: blur(2px);
+}
+
+.center {
+  width: min(100% - 2 * var(--space-4), 760px);
+  max-height: min(100% - 2 * var(--space-4), 760px);
+  border-radius: var(--radius-lg);
+}
+
+.drawer {
+  width: min(100%, 420px);
+  height: 100dvh;
+  max-height: 100dvh;
+  margin: 0 0 0 auto;
+  border-radius: var(--radius-lg) 0 0 var(--radius-lg);
+}
+
+.dialog[open].center {
+  animation: rise 220ms var(--ease);
+}
+
+.dialog[open].drawer {
+  animation: slide 260ms var(--ease);
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+}
+
+@keyframes slide {
+  from {
+    transform: translateX(100%);
+  }
+}
+
+.content {
+  position: relative;
+  height: 100%;
+}
+
+.close {
+  position: absolute;
+  top: var(--space-3);
+  right: var(--space-3);
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: var(--tap);
+  height: var(--tap);
+  border: 0;
+  border-radius: 50%;
+  background: var(--paper);
+  color: var(--ink-soft);
+}
+
+.close:hover {
+  color: var(--ink);
+  background: var(--accent-soft);
+}
