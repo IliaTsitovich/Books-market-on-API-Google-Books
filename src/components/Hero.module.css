@@ -1,0 +1,131 @@
+.hero {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  align-items: center;
+  gap: var(--space-7);
+  padding-block: var(--space-8) var(--space-7);
+}
+
+.eyebrow {
+  margin-bottom: var(--space-4);
+  color: var(--accent);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.title {
+  font-size: var(--text-hero);
+  font-weight: 600;
+  max-width: 12ch;
+}
+
+.title em {
+  font-style: italic;
+  font-weight: 500;
+  color: var(--accent);
+}
+
+.lead {
+  max-width: 46ch;
+  margin-top: var(--space-5);
+  color: var(--ink-soft);
+  font-size: var(--text-lg);
+  line-height: 1.5;
+}
+
+.cta {
+  margin-top: var(--space-6);
+  min-height: 52px;
+  padding: 0 var(--space-6);
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: var(--ink);
+  color: var(--paper);
+  font-weight: 600;
+  transition: transform 160ms var(--ease), background-color 160ms var(--ease);
+}
+
+.cta:hover {
+  background: var(--accent);
+}
+
+.art {
+  position: relative;
+  aspect-ratio: 1 / 0.9;
+  max-width: 520px;
+  width: 100%;
+  justify-self: center;
+}
+
+.disc {
+  position: absolute;
+  inset: 8% 6%;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, #f3e6ff 0%, var(--accent-soft) 45%, #f6e7dc 100%);
+}
+
+.cover {
+  position: absolute;
+  width: 38%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  border-radius: 6px 10px 10px 6px;
+  box-shadow: var(--shadow-cover);
+  background: var(--surface);
+  transition: transform 400ms var(--ease);
+}
+
+.placeholder {
+  background: linear-gradient(135deg, #e8e0f9, #f4ebe3);
+}
+
+.c0 {
+  left: 10%;
+  top: 22%;
+  transform: rotate(-9deg);
+}
+
+.c1 {
+  left: 31%;
+  top: 8%;
+  z-index: 2;
+  width: 42%;
+}
+
+.c2 {
+  right: 8%;
+  top: 24%;
+  transform: rotate(8deg);
+}
+
+.art:hover .c0 {
+  transform: rotate(-12deg) translateX(-6px);
+}
+
+.art:hover .c2 {
+  transform: rotate(11deg) translateX(6px);
+}
+
+@media (max-width: 899px) {
+  .hero {
+    grid-template-columns: 1fr;
+    gap: var(--space-5);
+    padding-block: var(--space-6) var(--space-5);
+  }
+
+  .art {
+    max-width: 360px;
+    order: -1;
+  }
+}
+
+@media (max-width: 479px) {
+  .lead {
+    font-size: var(--text-md);
+  }
+
+  .cta {
+    width: 100%;
+  }
+}

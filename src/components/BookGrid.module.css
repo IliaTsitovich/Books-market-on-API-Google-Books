@@ -1,0 +1,80 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(168px, 100%), 1fr));
+  gap: var(--space-7) var(--space-5);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Grid items default to min-width: auto, so one long unbroken author name would widen its column. */
+.grid > li {
+  min-width: 0;
+}
+
+@media (max-width: 479px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-6) var(--space-4);
+  }
+}
+
+.skeleton {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.skCover,
+.skLine {
+  display: block;
+  border-radius: var(--radius-sm);
+  background: linear-gradient(90deg, #efe8df 25%, #f7f2ec 50%, #efe8df 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s infinite linear;
+}
+
+.skCover {
+  aspect-ratio: 2 / 3;
+  margin-bottom: var(--space-2);
+}
+
+.skLine {
+  height: 14px;
+}
+
+.short {
+  width: 60%;
+}
+
+@keyframes shimmer {
+  to {
+    background-position: -200% 0;
+  }
+}
+
+.state {
+  display: grid;
+  justify-items: center;
+  gap: var(--space-2);
+  padding: var(--space-8) var(--space-4);
+  border: 1px dashed var(--line);
+  border-radius: var(--radius-lg);
+  color: var(--ink-soft);
+  text-align: center;
+}
+
+.stateTitle {
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+}
+
+.state button {
+  margin-top: var(--space-3);
+}
+
+.more {
+  display: flex;
+  justify-content: center;
+  margin-top: var(--space-7);
+}

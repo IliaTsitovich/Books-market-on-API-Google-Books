@@ -1,0 +1,14 @@
+.price {
+  font-weight: 700;
+  font-size: var(--text-md);
+  font-variant-numeric: tabular-nums;
+}
+
+.free {
+  color: var(--success);
+}
+
+.na {
+  color: var(--ink-muted);
+  font-size: var(--text-sm);
+}

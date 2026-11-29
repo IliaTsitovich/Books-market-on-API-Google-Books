@@ -1,0 +1,15 @@
+.rating {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  font-size: var(--text-xs);
+  color: var(--ink-muted);
+}
+
+.stars {
+  letter-spacing: 1px;
+  background: linear-gradient(90deg, var(--star) var(--fill), var(--line) var(--fill));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
